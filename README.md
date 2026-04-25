@@ -32,3 +32,15 @@ pip install dbt-spark
 ```bash
 dbt init dbt_cdp_dev
 ```
+
+## cmd
+
+```bash
+dbt debug
+dbt parse
+dbt compile
+dbt run
+dbt test
+dbt docs generate
+dbt docs serve
+``
